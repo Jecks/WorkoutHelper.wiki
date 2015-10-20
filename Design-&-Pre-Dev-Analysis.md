@@ -6,9 +6,9 @@ Workout Helper must provide an interface to manage workouts, from the creation o
 
 A Workout (or a training session) can be seen as a list of exercises sequentially executed during a certain amount of time, series, resting time, and in a certain order. the software must be able to store basic sessions as well as custom made created by the user.
 
-![Mockup main page](https://www.draw.io/#G0B68WL5IRY6-2eTc5ZGNpWUxlUnM)
+[Mockup main screen](https://www.draw.io/#G0B68WL5IRY6-2eTc5ZGNpWUxlUnM)
 
 Users can monitor their progresses on a given exercise by filling their result while practicing. The software must provide an easy way to input and save results during a session.
    
  
-![initial UML diagram](https://drive.draw.io/#G0B68WL5IRY6-2OWRpTmxTSWd1VGs)
+[UML diagram ( TODO )](https://drive.draw.io/#G0B68WL5IRY6-2OWRpTmxTSWd1VGs)
